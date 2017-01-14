@@ -58,13 +58,15 @@ https://code.google.com/p/rion-overlay/source/browse/net-im/
 
 ### unstable ###
 openSUSE_13.1, openSUSE_13.2, openSUSE_Leap_42.1, openSUSE_Leap_42.2, openSUSE_Tumbleweed
-`sudo zypper ar -f http://download.opensuse.org/repositories/home:/EGDFree:/vacuum-im:/git/openSUSE_Tumbleweed/ vacuum`
-`sudo zypper up -r vacuum`
+
+1. `sudo zypper ar -f http://download.opensuse.org/repositories/home:/EGDFree:/vacuum-im:/git/openSUSE_Tumbleweed/ vacuum`
+1. `sudo zypper up -r vacuum`
 
 ### unstable Qt5 ###
 openSUSE_Leap_42.2, openSUSE_Tumbleweed
-`sudo zypper ar -f http://download.opensuse.org/repositories/home:/EGDFree:/vacuum-im:/git:/qt5/openSUSE_Tumbleweed/ vacuum_qt5`
-`sudo zypper up -r vacuum_qt5`
+
+1. `sudo zypper ar -f http://download.opensuse.org/repositories/home:/EGDFree:/vacuum-im:/git:/qt5/openSUSE_Tumbleweed/ vacuum_qt5`
+1. `sudo zypper up -r vacuum_qt5`
 
 # Ubuntu #
 ### release ###
