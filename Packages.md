@@ -32,13 +32,13 @@ Fedora 23, 24, 25 release supports.
 ### release ###
 
 `cd /etc/yum.repos.d/`  
-`wget http://download.opensuse.org/repositories/network:messaging:vacuum-im:release/Fedora_23/network:messaging:vacuum-im:release.repo`  
+`wget http://download.opensuse.org/repositories/network:messaging:vacuum-im:release/Fedora_25/network:messaging:vacuum-im:release.repo`  
 `yum install vacuum-im`
 
 ### unstable ###
 
 `cd /etc/yum.repos.d/`  
-`wget http://download.opensuse.org/repositories/network:messaging:vacuum-im:unstable/Fedora_23/network:messaging:vacuum-im:unstable.repo`  
+`wget http://download.opensuse.org/repositories/network:messaging:vacuum-im:unstable/Fedora_25/network:messaging:vacuum-im:unstable.repo`  
 `yum install vacuum-im`
 
 # FreeBSD #
