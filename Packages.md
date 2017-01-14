@@ -27,7 +27,7 @@ Add lines to the end of file /etc/pacman.conf
 http://www.notesalexp.org/
 
 # Fedora #
-Fedora 21, 22, 23 release supports.
+Fedora 23, 24, 25 release supports.
 
 ### release ###
 
