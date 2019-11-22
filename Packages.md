@@ -24,10 +24,10 @@ Add lines to the end of file /etc/pacman.conf
 `pacman -S vacuum-im`
 
 # Debian #
-http://www.notesalexp.org/
+https://www.notesalexp.org/
 
 # Fedora #
-Fedora 23, 24, 25 release supports.
+Fedora 29, 30, 31 release supports, also Rawhide.
 
 ### release ###
 
@@ -77,6 +77,4 @@ openSUSE_Leap_42.2, openSUSE_Tumbleweed
 
 ### unstable ###
 
-`sudo add-apt-repository ppa:vacuum-im/unstable`  
-`sudo apt-get update`  
-`sudo apt-get install vacuum`
+Follow [instructions from OBS page](https://software.opensuse.org//download.html?project=network%3Amessaging%3Avacuum-im%3Aunstable&package=vacuum-im).
